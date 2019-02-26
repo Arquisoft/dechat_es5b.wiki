@@ -1,4 +1,3 @@
-## Decisions taken:
 ### Work done:
 * Documentation v0.1
 * SOLID Demos - Launch breaks app and extra research
