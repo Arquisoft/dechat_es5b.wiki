@@ -7,7 +7,7 @@
 ### Work over:
 * Angular language
 * Node.js
-* PODS connections and RDTF
+* PODS connections and RDF
 * SPARQL query language
 * 
 ### Alternatives planed:
