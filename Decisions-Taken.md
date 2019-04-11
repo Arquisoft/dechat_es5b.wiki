@@ -1,21 +1,22 @@
 ### Work done:
-* Documentation v0.1
+* Documentation v1.0
 * SOLID Demos - Launch breaks app and extra research
 * Angular apps analysis - Login ready
 * Peer to peer (p2p)
 * Node.js
 * Webpack
 * Solid-file-client
+* Internacionalization
 
-### Work over:
+### Working on:
 * PODS connections and RDF
 * SPARQL query language
 
-### Alternatives planed:
+### Planned alternatives:
 * ASCIIDocFX
 * Bootstrap
 
-### Alternatives discarted:
+### Discarded alternatives:
 * Java
 * SpringBoot
 * Angular language
